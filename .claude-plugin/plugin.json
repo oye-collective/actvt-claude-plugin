@@ -3,7 +3,7 @@
   "name": "actvt",
   "displayName": "Actvt",
   "version": "1.1.5",
-  "description": "Query live Mac system metrics, listening ports, and Claude Code and Codex session history from Actvt.",
+  "description": "Query live Mac metrics, listening ports, your plan limits, and the live sessions and history of Claude Code, Codex and pi from Actvt.",
   "author": {
     "name": "Oye Collective",
     "url": "https://actvt.io"
