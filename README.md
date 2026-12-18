@@ -45,6 +45,26 @@ the session tools over the last 30 days, and remote sessions. A trial or Premium
 history and `agent_usage_limits`. The full transcript tool also needs **Settings > MCP** to allow
 raw transcripts.
 
+## The band above the prompt
+
+In a current Claude Code the plugin also draws two lines above your prompt, read from Actvt every
+30 seconds, and plan limits every 5 minutes, the rate Actvt itself checks them. If they don't show, `claude update` brings the version that draws them.
+
+```
+Mac     CPU 32% · GPU 22% · memory normal
+Agents  2 Claude Code, 1 Codex running · 3 on dgx · Claude 5h 41% · Claude week 78% · $4.20 today · 1 waiting on you
+```
+
+The first line is this Mac's load, and it says so when macOS throttles or runs short of memory.
+The second is the agents running here and on your Remote Sessions machines, how many of those wait
+on your answer, your plan limits and what today has cost so far. Each part shows only what your
+license already gets over MCP, as Tools above lists it. Type `/actvt`
+for the same data per session and per machine, with when each limit resets. Esc closes it.
+
+The band asks only Actvt, on this Mac, and makes no other network call. With Actvt closed or its
+MCP server off it shows one line saying so. Outside macOS it draws nothing. Collapse it with the
+`[-]` at its right edge.
+
 ## How the token works
 
 Actvt binds loopback at `http://127.0.0.1:4096/mcp` behind a bearer token that is generated per
@@ -60,5 +80,5 @@ reason.
 
 ## License
 
-This plugin, meaning the manifest, MCP config and helper script here, is MIT licensed. **The
+This plugin, meaning the manifest, MCP config, helper script and band here, is MIT licensed. **The
 Actvt application itself is closed source** and is distributed from [actvt.io](https://actvt.io).
