@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "actvt",
   "displayName": "Actvt",
-  "version": "1.1.5",
+  "version": "1.2.0",
   "description": "Query live Mac metrics, listening ports, your plan limits, and the live sessions and history of Claude Code, Codex and pi from Actvt.",
   "author": {
     "name": "Oye Collective",
